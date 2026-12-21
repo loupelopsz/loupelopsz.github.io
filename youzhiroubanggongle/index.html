@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优质肉帮攻略系统寀小花海棠_新手进阶玩法指南_热门阵容推荐</title>
+<meta name="description" content="优质肉帮攻略系统寀小花海棠，提供新手入门流程、进阶阵容搭配、资源获取路线与常见问题解答，帮助你快速掌握优质肉帮攻略系统寀小花海棠的核心玩法。">
+<meta name="keywords" content="优质肉帮攻略系统,寀小花海棠,攻略系统,阵容搭配,新手进阶">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="优质肉帮攻略系统寀小花海棠_新手进阶玩法指南_热门阵容推荐">
+<meta property="og:description" content="优质肉帮攻略系统寀小花海棠的完整玩法解析，含新手入门、进阶阵容、资源路线与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134a3d;
+  --brand-light:#e6f3ef;
+  --accent:#c2703d;
+  --accent-light:#fdf0e6;
+  --ink:#1b2426;
+  --ink-soft:#4a5a5e;
+  --line:#d7e2df;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(19,74,61,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#2f9c80);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:.95rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:99px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#134a3d 0%,#1f6f5c 55%,#2f9c80 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.18),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 4.5rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{font-size:clamp(.95rem,1.4vw,1.05rem);color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:99px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:flex;gap:1.5rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.82)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.28);
+  border:4px solid rgba(255,255,255,.25);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- sections ---------- */
+section{padding:3.5rem 0}
+.section-head{margin-bottom:2rem;max-width:56em}
+.section-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);background:var(--accent-light);padding:.25rem .7rem;border-radius:99px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;margin:0 0 .6rem;font-weight:800;color:var(--brand-dark)}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:700;color:var(--ink)}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* search + filter */
+.toolbar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);margin-bottom:1.75rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfdfc;
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.15)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem .95rem;border-radius:99px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.hero-filter-note{font-size:.85rem;color:var(--ink-soft);margin:0}
+
+/* guide cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.25rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  box-shadow:0 2px 8px rgba(19,74,61,.04);
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(19,74,61,.12);border-color:#bcd6cf}
+.card .kicker{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.icon-btn{
+  background:#f2f8f6;border:1px solid var(--line);border-radius:99px;
+  padding:.35rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#e6f3ef;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.icon-btn.saved{background:var(--accent-light);border-color:var(--accent);color:#9c5327;font-weight:700}
+.empty-hint{color:var(--ink-soft);font-size:.95rem;padding:1.5rem 0;display:none}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.25rem 1.25rem;position:relative;box-shadow:0 2px 8px rgba(19,74,61,.04);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.25rem;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(31,111,92,.35);
+}
+.step h3{margin-top:.4rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.split-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split ul{margin:.9rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem}
+.split ul li{margin-bottom:.45rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7fbfa}
+.badge{display:inline-block;padding:.15rem .55rem;border-radius:99px;font-size:.78rem;font-weight:700;background:var(--accent-light);color:#9c5327}
+.badge-green{background:var(--brand-light);color:var(--brand-dark)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem}
+.gallery figure{
+  margin:0;border-radius:14px;overflow:hidden;position:relative;background:#fff;
+  border:1px solid var(--line);box-shadow:0 2px 8px rgba(19,74,61,.04);
+  transition:transform .2s,box-shadow .2s;
+}
+.gallery figure:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(19,74,61,.14)}
+.gallery img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.gallery figcaption{padding:.65rem .8rem;font-size:.85rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fbfa}
+.faq-q .arrow{transition:transform .22s;color:var(--accent);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* comments */
+.comment-list{display:grid;gap:1rem;margin-top:1.2rem}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+}
+.comment-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.4rem}
+.comment-top strong{color:var(--brand-dark);font-size:.95rem}
+.comment-top span{font-size:.8rem;color:var(--ink-soft)}
+.comment p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.5rem;text-align:center;
+  box-shadow:0 18px 40px rgba(19,74,61,.22);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.88);max-width:44em;margin:0 auto 1.5rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#123830;color:#cfe3dd;padding:3rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;font-weight:700}
+.site-footer p{font-size:.9rem;color:#a9c6be;margin:.5rem 0 0}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#cfe3dd}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#9bb8b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + modal + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,32,28,.55);display:none;
+  z-index:90;padding:1.2rem;
+}
+.modal-mask.show{display:grid;place-items:center}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem;color:var(--brand-dark)}
+.modal p{font-size:.93rem;color:var(--ink-soft);margin:0 0 1rem}
+.modal-fields{display:grid;gap:.7rem}
+.modal-fields input,.modal-fields textarea{
+  width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbfdfc;
+}
+.modal-foot{display:flex;justify-content:flex-end;gap:.7rem;margin-top:1.2rem}
+.modal-foot .btn{padding:.6rem 1.2rem;border-radius:10px}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-plain{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(19,74,61,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.5rem;gap:2rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  :root{font-size:15px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(19,74,61,.12);
+    display:none;padding:.6rem .8rem;
+  }
+  .main-nav.show{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem;border-radius:10px}
+  .header-inner{position:relative}
+  section{padding:2.5rem 0}
+  .cta-band{padding:1.8rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">肉</span>
+      <span>优质肉帮攻略系统寀小花海棠</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">系统概览</a></li>
+        <li><a href="#guides">攻略精选</a></li>
+        <li><a href="#steps">入门流程</a></li>
+        <li><a href="#lineup">阵容推荐</a></li>
+        <li><a href="#gallery">场景图集</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">玩法研究 · 阵容实测 · 路线规划</span>
+        <h1>优质肉帮攻略系统寀小花海棠</h1>
+        <p>一套围绕“优质肉帮攻略系统寀小花海棠”整理的实战型玩法资料库。从新手第一天该做什么，到中后期的阵容取舍、资源分配和节奏把控，这里都用可执行的步骤讲清楚，让你少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看攻略精选</a>
+          <a class="btn btn-ghost" href="#steps">新手入门流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 大</strong><span>玩法板块</span></div>
+          <div><strong>60+</strong><span>条实操要点</span></div>
+          <div><strong>每周</strong><span>版本节奏更新</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="玩家围绕优质肉帮攻略系统寀小花海棠展开阵容讨论与资料整理" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">系统概览</span>
+        <h2>优质肉帮攻略系统寀小花海棠到底在解决什么问题</h2>
+        <p>很多玩家刚接触这个玩法时，最大的困扰不是不会操作，而是不知道先做什么、后做什么，资源一乱就全盘被动。优质肉帮攻略系统寀小花海棠把零散的经验整理成有先后顺序的路线，让每一步都有明确的收益预期。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="kicker">节奏</span>
+          <h3>前期怎么抢节奏</h3>
+          <p>开局阶段资源最稀缺，决定了后续全部的成长曲线。优先把稳定产出的部分做满，再考虑一次性爆发，是这套攻略系统一直强调的底层逻辑。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">取舍</span>
+          <h3>中期阵容怎么选</h3>
+          <p>寀小花海棠阵容体系强调“能打能续航”，中期的核心不是堆数量，而是把有限的位置留给收益最高的组合，避免出现打不动又扛不住的局面。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">资源</span>
+          <h3>资源该往哪里投</h3>
+          <p>每天的获取量是基本固定的，差别在于分配。优质肉帮攻略系统建议先保证主干路线的养成，再考虑边角强化，这样成长不会出现断档。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">细节</span>
+          <h3>容易被忽略的小项</h3>
+          <p>提示信息、冷却时间、每日上限这些不起眼的细节，往往决定一整天效率的上限。系统里有专门一栏整理这些容易漏掉的要点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">攻略精选</span>
+        <h2>按主题筛选的实战攻略清单</h2>
+        <p>下面这些内容都可以直接照着做。你可以用关键词搜索，也可以按分类标签筛选，找到最贴合你当前进度的那一篇。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索攻略标题或要点，例如：阵容、资源、新手" aria-label="搜索攻略">
+        <div class="chips" role="group" aria-label="攻略分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="newbie">新手</button>
+          <button class="chip" data-filter="lineup">阵容</button>
+          <button class="chip" data-filter="resource">资源</button>
+          <button class="chip" data-filter="advanced">进阶</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="guideGrid">
+        <article class="card" data-cat="newbie" data-title="新手三天入门路线">
+          <span class="kicker">新手</span>
+          <h3>三天入门路线怎么走</h3>
+          <p>第一天把基础流程全部走通，第二天补齐稳定产出，第三天再决定方向。优质肉帮攻略系统寀小花海棠把这三天的动作拆成可勾选的清单。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="36">👍 <span>36</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lineup" data-title="寀小花海棠阵容搭配思路">
+          <span class="kicker">阵容</span>
+          <h3>寀小花海棠阵容怎么搭</h3>
+          <p>前排要能顶住，中排负责输出，后排补足容错。篇幅不长，但每条搭配都说明了为什么这样排，避免生搬硬套。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="52">👍 <span>52</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="resource" data-title="每日资源获取上限清单">
+          <span class="kicker">资源</span>
+          <h3>每日资源上限清单</h3>
+          <p>把每天能拿到的部分列出来，按性价比排序，优先完成收益最高、耗时最短的几项，剩下的时间再处理长周期内容。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="28">👍 <span>28</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="advanced" data-title="中后期节奏控制与换阵">
+          <span class="kicker">进阶</span>
+          <h3>中后期节奏与换阵时机</h3>
+          <p>什么时候该稳住、什么时候该换阵，判断标准要写在纸上。优质肉帮攻略系统给了三个可以直接套用的判断条件。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="41">👍 <span>41</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="newbie" data-title="新手最容易踩的五个坑">
+          <span class="kicker">新手</span>
+          <h3>新手最容易踩的五个坑</h3>
+          <p>分散投资、过早换阵、忽略上限、乱用一次性资源、不做记录。每一个坑都会让进度拖慢好几天。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="33">👍 <span>33</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lineup" data-title="低成本稳定阵容模板">
+          <span class="kicker">阵容</span>
+          <h3>低成本稳定阵容模板</h3>
+          <p>不需要稀有资源也能成型，适合前期过渡。稳定性的关键在于站位和补充节奏，而不是单个位置多强。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="24">👍 <span>24</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="resource" data-title="资源分配优先级表">
+          <span class="kicker">资源</span>
+          <h3>资源分配优先级表</h3>
+          <p>把资源按“主干、补充、点缀”三档划分，主干必满，补充按需求，点缀最后考虑。分档之后决策会快很多。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="45">👍 <span>45</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="advanced" data-title="长线养成的记录方法">
+          <span class="kicker">进阶</span>
+          <h3>长线养成的记录方法</h3>
+          <p>用一张简单的表格记录每天的变化，两周之后就能看出哪一步真正有效。优质肉帮攻略系统寀小花海棠建议从第六天开始记录。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="19">👍 <span>19</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="#guides">🔗 复制</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的攻略，试试换个关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">入门流程</span>
+        <h2>四步走完优质肉帮攻略系统寀小花海棠的入门期</h2>
+        <p>入门期不需要面面俱到，按照下面四步推进，每一步只解决一个核心问题，节奏反而更快。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先熟悉主流程</h3>
+          <p>把基础流程完整跑一遍，不用追求最优，先建立整体认知。知道每一步的收益来自哪里，后续调整才有依据。</p>
+        </div>
+        <div class="step">
+          <h3>锁定稳定产出</h3>
+          <p>把每天稳定能获得的部分先做满，这是整个成长曲线的地基。稳定产出到位之后，临时的爆发才有意义。</p>
+        </div>
+        <div class="step">
+          <h3>确定阵容方向</h3>
+          <p>根据自己的实际配置确定一个主方向，寀小花海棠体系里可选项不少，但前期只专注一条线效率最高。</p>
+        </div>
+        <div class="step">
+          <h3>建立记录习惯</h3>
+          <p>把关键节点记录下来，包括换阵时间、资源积累速度和关键节点的达成情况，后面的判断会轻松很多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lineup">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="section-tag">阵容推荐</span>
+          <h2>寀小花海棠体系下的三种实用组合</h2>
+          <p>不同的进度对应不同的组合思路。优质肉帮攻略系统并不推崇唯一答案，而是给出判断依据，让你按自己的情况选择。</p>
+          <ul>
+            <li><strong>过渡型组合：</strong>成型快、成本低，适合刚进入中期时使用，重点保证不卡进度。</li>
+            <li><strong>平衡型组合：</strong>攻守兼备，容错高，适合绝大多数玩家长期使用。</li>
+            <li><strong>极限型组合：</strong>资源需求高，但在关键节点能明显拉开差距。</li>
+          </ul>
+        </div>
+        <div class="split-figure">
+          <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=900&q=70" alt="优质肉帮攻略系统寀小花海棠三种阵容组合的对比示意图" loading="lazy" width="900" height="619">
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:2rem">
+        <table>
+          <thead>
+            <tr>
+              <th>组合类型</th>
+              <th>成型成本</th>
+              <th>适用进度</th>
+              <th>主要特点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>过渡型组合</td>
+              <td><span class="badge-green">低</span></td>
+              <td>中期起步</td>
+              <td>成型快，稳定不卡进度</td>
+            </tr>
+            <tr>
+              <td>平衡型组合</td>
+              <td><span class="badge">中</span></td>
+              <td>中期到后期</td>
+              <td>容错高，适合长期使用</td>
+            </tr>
+            <tr>
+              <td>极限型组合</td>
+              <td><span class="badge">高</span></td>
+              <td>后期冲刺</td>
+              <td>上限高，关键节点优势明显</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">场景图集</span>
+        <h2>攻略落地场景一览</h2>
+        <p>这些画面来自日常整理与实测过程，涵盖阵容演练、资源记录和进度复盘等场景，帮助你更直观地理解整套方法。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=70" alt="记录优质肉帮攻略系统寀小花海棠每日进度的表格" loading="lazy" width="600" height="600">
+          <figcaption>进度记录与复盘</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=70" alt="玩家讨论寀小花海棠阵容搭配的现场场景" loading="lazy" width="600" height="600">
+          <figcaption>阵容搭配讨论</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=70" alt="优质肉帮攻略系统寀小花海棠资源分配优先级整理" loading="lazy" width="600" height="600">
+          <figcaption>资源分配整理</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="寀小花海棠体系中期换阵时机的判断分析" loading="lazy" width="600" height="600">
+          <figcaption>换阵时机分析</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问题</span>
+        <h2>关于优质肉帮攻略系统寀小花海棠的高频疑问</h2>
+        <p>下面这些问题来自实际提问中最多的一部分，回答尽量简短直接，方便快速查阅。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">新手第一天应该优先做什么？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先完整跑通一遍主流程，把基础操作和收益来源搞清楚。优质肉帮攻略系统寀小花海棠强调，第一天不做高成本投入，重点是建立整体认知，避免后面反复返工。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">寀小花海棠阵容一定要照着模板走吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不需要完全照抄。模板的价值在于提供判断结构，你需要根据自己的实际配置微调。重点看的是站位逻辑和资源投入顺序，而不是某个位置具体放什么。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">资源不够用时，先补哪一块？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先保证主干路线的稳定产出，这部分不到位，其他投入的边际收益都会打折。等主干稳定之后，再考虑补充和点缀性质的投入。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中期什么信号说明该换阵了？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常见信号有三个：稳定收益明显下滑、关键节点反复卡住、现有资源已明显溢出却无处可用。出现其中两个，就可以考虑调整方向。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">攻略多久更新一次更合适？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议每周整理一次，把变化的部分单独记录下来。优质肉帮攻略系统寀小花海棠的资料也会按版本节奏补充说明，保持前后一致。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">玩家反馈</span>
+        <h2>来自实践者的真实体会</h2>
+        <p>以下内容整理自参与整理与实测的玩家反馈，涵盖了不同进度阶段的常见感受。</p>
+      </div>
+
+      <div class="comment-list">
+        <div class="comment">
+          <div class="comment-top"><strong>阿泽</strong><span>入门第 5 天</span></div>
+          <p>之前一直是看到什么做什么，进度拖得很慢。照着优质肉帮攻略系统寀小花海棠的清单走了三天，至少知道每天先做什么了，心态也稳了很多。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-top"><strong>小满</strong><span>中期玩家</span></div>
+          <p>换阵时机那部分对我帮助最大。之前一直舍不得调整，结果卡了快一周。现在有个明确的判断标准，做决定不再纠结。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-top"><strong>北岸</strong><span>长期记录者</span></div>
+          <p>记录表格看起来麻烦，但坚持两周之后确实能看出问题在哪。寀小花海棠体系讲的那些细节，基本上都在表格里体现出来了。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把你的实战经验也补充进来</h2>
+        <p>优质肉帮攻略系统寀小花海棠的内容一直在持续完善。如果你有更新的玩法思路、有效的阵容组合或者值得记录的细节，欢迎投稿，我们会把它整理进对应的板块。</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" id="copyPage">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>优质肉帮攻略系统寀小花海棠</h4>
+        <p>专注于玩法路线整理、阵容搭配分析与资源规划参考，帮助玩家用更清晰的方式推进每一步。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">系统概览</a></li>
+          <li><a href="#guides">攻略精选</a></li>
+          <li><a href="#steps">入门流程</a></li>
+          <li><a href="#lineup">阵容推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <ul>
+          <li><a href="#gallery">场景图集</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">玩家反馈</a></li>
+          <li><a href="#contact">投稿合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 优质肉帮攻略系统寀小花海棠 · 内容仅供玩法参考</span>
+      <span>整理日期：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写你的玩法思路或阵容组合，我们会整理后加入到对应板块。</p>
+    <form class="modal-fields" id="submitForm">
+      <input type="text" name="nickname" placeholder="你的称呼" required aria-label="你的称呼">
+      <input type="text" name="title" placeholder="投稿主题，例如：中期阵容微调" required aria-label="投稿主题">
+      <textarea name="content" rows="4" placeholder="简要描述你的思路或实测结果" required aria-label="投稿内容"></textarea>
+    </form>
+    <div class="modal-foot">
+      <button class="btn btn-plain" id="closeSubmit">取消</button>
+      <button class="btn btn-solid" id="sendSubmit">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"优质肉帮攻略系统寀小花海棠",
+  "description":"提供优质肉帮攻略系统寀小花海棠的新手入门、阵容搭配、资源规划与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "datePublished":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"优质肉帮攻略系统寀小花海棠"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#guideGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || title.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞、收藏、复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        n--; likeBtn.classList.remove('liked');
+        span.textContent = n;
+        showToast('已取消点赞');
+      }else{
+        n++; likeBtn.classList.add('liked');
+        likeBtn.setAttribute('data-count', n);
+        span.textContent = n;
+        showToast('感谢点赞，已记录你的支持');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = location.origin + location.pathname + (copyBtn.getAttribute('data-link') || '');
+      copyLink(url, '攻略链接已复制');
+      return;
+    }
+  });
+
+  function copyLink(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }, function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyPage').addEventListener('click', function(){
+    copyLink(location.href, '本页链接已复制');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var opened = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitModal.classList.add('show');
+  });
+  document.getElementById('closeSubmit').addEventListener('click', function(){
+    submitModal.classList.remove('show');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) submitModal.classList.remove('show');
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var form = document.getElementById('submitForm');
+    if(!form.checkValidity()){
+      form.reportValidity();
+      return;
+    }
+    submitModal.classList.remove('show');
+    form.reset();
+    showToast('投稿已提交，感谢你的分享');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitModal.classList.contains('show')){
+      submitModal.classList.remove('show');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前区块高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.removeAttribute('aria-current');
+            if(a.getAttribute('href') === '#' + entry.target.id){
+              a.setAttribute('aria-current','true');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
